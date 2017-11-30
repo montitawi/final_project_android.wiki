@@ -23,3 +23,38 @@
 ![](https://scontent.fbkk18-1.fna.fbcdn.net/v/t31.0-8/24130533_807323022803569_205049694717334326_o.jpg?oh=65bd8188d82c87f2c9c26bc21cc3ae7c&oe=5AD5EA07)
 * หน้าที่เจ็ด ถ้าผู้ใช้กดปุ่มแชร์ด้านบน จะเป็นการแชร์ Screen Shot โดยจะมีการถามว่าผู้ใช้ต้องการจะแชร์ไปยังแอพใด
 * หน้าที่แปด เป็นตัวอย่างที่ผู้ใช้เลือกจะแชร์ไปยัง Facebook
+
+## API
+Login With Facebook
+```
+private LoginButton btnLogin;
+private CallbackManager callbackManager;
+btnLogin.setReadPermissions(Arrays.asList("user_photos", "email", "public_profile"));
+
+        btnLogin.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                Toast.makeText(MainActivity.this, "Success", Toast.LENGTH_SHORT).show();
+                goBingoGame();
+
+            }
+
+            @Override
+            public void onCancel() {
+                Toast.makeText(MainActivity.this, "Cancel Login ", Toast.LENGTH_SHORT).show();
+
+            }
+
+            @Override
+            public void onError(FacebookException e) {
+                Toast.makeText(MainActivity.this, "Error " + e, Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+@Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        callbackManager.onActivityResult(requestCode, resultCode, data);
+
+    }
+```
