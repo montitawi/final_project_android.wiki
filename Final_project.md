@@ -26,7 +26,8 @@
 
 ## API
 Login With Facebook
-`private LoginButton btnLogin;
+``
+private LoginButton btnLogin;
 private CallbackManager callbackManager;
 btnLogin.setReadPermissions(Arrays.asList("user_photos", "email", "public_profile"));
 
@@ -55,7 +56,8 @@ btnLogin.setReadPermissions(Arrays.asList("user_photos", "email", "public_profil
         super.onActivityResult(requestCode, resultCode, data);
         callbackManager.onActivityResult(requestCode, resultCode, data);
 
-    }`
+    }
+``
 
 ## APK
 [File APK](https://drive.google.com/file/d/14P14cjlvTyXjiCFLOUKtEsPSEMbLZXh6/view?usp=sharing)
