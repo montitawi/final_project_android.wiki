@@ -4,3 +4,7 @@
 * สร้างกระดาษ Bingo ได้
 * เล่นเกม Bingo ได้
 * Share Screen Shot ได้
+
+## Screen Shot
+![](https://i.imgur.com/CrfKfrp.png)
+
