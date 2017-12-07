@@ -64,3 +64,6 @@ btnLogin.setReadPermissions(Arrays.asList("user_photos", "email", "public_profil
 
 ## Presentation Video
 [Presentation Video](https://youtu.be/JtLlTer5JJs)
+
+## PlayStore
+[Play Store](https://play.google.com/store/apps/details?id=kmitl.finalproject.montita58070114.bingo)
