@@ -60,7 +60,7 @@ btnLogin.setReadPermissions(Arrays.asList("user_photos", "email", "public_profil
 ```
 
 ## APK
-[File APK](https://drive.google.com/file/d/14P14cjlvTyXjiCFLOUKtEsPSEMbLZXh6/view?usp=sharing)
+[File APK](https://drive.google.com/file/d/1w3qFtBmTuIRtTOEB1GXlQ4omgQI2z5q-/view?usp=sharing)
 
 ## Presentation Video
 [Presentation Video](https://youtu.be/JtLlTer5JJs)
